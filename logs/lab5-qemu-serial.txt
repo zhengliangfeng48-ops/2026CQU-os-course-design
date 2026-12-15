@@ -1,0 +1,37 @@
+            _       _ _____      _             _             _   _ _   _ _   _           
+  _ __ ___ (_)_ __ (_) ____|   _| | ___ _ __  | |__  _   _  | | | | \ | | | | | ___ _ __ 
+ | '_ ` _ \| | '_ \| |  _|| | | | |/ _ \ '__| | '_ \| | | | | |_| |  \| | | | |/ _ \ '__|
+ | | | | | | | | | | | |__| |_| | |  __/ |    | |_) | |_| | |  _  | |\  | |_| |  __/ |   
+ |_| |_| |_|_|_| |_|_|_____\__,_|_|\___|_|    |_.__/ \__, | |_| |_|_| \_|\___/ \___|_|   
+                                                     |___/                               
+get tickcount.
+
+[0] current tick: 5
+get tickcount.
+
+[1] current tick: 9
+get tickcount.
+
+[2] current tick: 13
+get tickcount.
+
+[3] current tick: 18
+get tickcount.
+
+[4] current tick: 23
+get tickcount.
+
+[5] current tick: 28
+get tickcount.
+
+[6] current tick: 33
+get tickcount.
+
+[7] current tick: 38
+get tickcount.
+
+[8] current tick: 43
+get tickcount.
+
+[9] current tick: 51
+qemu-system-aarch64: terminating on signal 15 from pid 16150 (timeout)

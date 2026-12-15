@@ -1,0 +1,19 @@
+[  7%] Building C object kernel/hwi/CMakeFiles/hwi.dir/prt_gic_init.c.obj
+[ 14%] Building C object kernel/hwi/CMakeFiles/hwi.dir/prt_gicd_init.c.obj
+[ 21%] Building C object kernel/hwi/CMakeFiles/hwi.dir/prt_gicr_init.c.obj
+[ 21%] Built target hwi
+[ 28%] Building ASM object bsp/CMakeFiles/bsp.dir/start.S.obj
+[ 35%] Building ASM object bsp/CMakeFiles/bsp.dir/prt_reset_vector.S.obj
+[ 42%] Building C object bsp/CMakeFiles/bsp.dir/print.c.obj
+[ 50%] Building C object bsp/CMakeFiles/bsp.dir/vsnprintf_s.c.obj
+[ 57%] Building ASM object bsp/CMakeFiles/bsp.dir/prt_vector.S.obj
+[ 64%] Building C object bsp/CMakeFiles/bsp.dir/prt_exc.c.obj
+[ 71%] Building C object bsp/CMakeFiles/bsp.dir/hwi_init.c.obj
+[ 78%] Building C object bsp/CMakeFiles/bsp.dir/timer.c.obj
+[ 78%] Built target bsp
+[ 85%] Building C object kernel/tick/CMakeFiles/tick.dir/prt_tick.c.obj
+[ 85%] Built target tick
+[ 92%] Building C object CMakeFiles/miniEuler.elf.dir/main.c.obj
+[100%] Linking C executable miniEuler.elf
+/usr/bin/aarch64-linux-gnu-ld.bfd: warning: miniEuler.elf has a LOAD segment with RWX permissions
+[100%] Built target miniEuler.elf

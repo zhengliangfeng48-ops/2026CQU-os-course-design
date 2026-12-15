@@ -1,0 +1,25 @@
+[  4%] Building C object kernel/sem/CMakeFiles/sem.dir/prt_sem.c.obj
+[  9%] Building C object kernel/sem/CMakeFiles/sem.dir/prt_sem_init.c.obj
+[  9%] Built target sem
+[ 13%] Building ASM object bsp/CMakeFiles/bsp.dir/start.S.obj
+[ 18%] Building ASM object bsp/CMakeFiles/bsp.dir/prt_reset_vector.S.obj
+[ 22%] Building C object bsp/CMakeFiles/bsp.dir/print.c.obj
+[ 27%] Building C object bsp/CMakeFiles/bsp.dir/vsnprintf_s.c.obj
+[ 31%] Building ASM object bsp/CMakeFiles/bsp.dir/prt_vector.S.obj
+[ 36%] Building C object bsp/CMakeFiles/bsp.dir/prt_exc.c.obj
+[ 40%] Building C object bsp/CMakeFiles/bsp.dir/hwi_init.c.obj
+[ 45%] Building C object bsp/CMakeFiles/bsp.dir/timer.c.obj
+[ 50%] Building C object bsp/CMakeFiles/bsp.dir/mmu.c.obj
+/home/zlf/coding/2026CQU-os-course-design/lab8/src/bsp/mmu.c: In function ‘mmu_init’:
+/home/zlf/coding/2026CQU-os-course-design/lab8/src/bsp/mmu.c:321:5: error: implicit declaration of function ‘os_asm_invalidate_dcache_all’ [-Wimplicit-function-declaration]
+  321 |     os_asm_invalidate_dcache_all();
+      |     ^~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/zlf/coding/2026CQU-os-course-design/lab8/src/bsp/mmu.c:322:5: error: implicit declaration of function ‘os_asm_invalidate_icache_all’ [-Wimplicit-function-declaration]
+  322 |     os_asm_invalidate_icache_all();
+      |     ^~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/zlf/coding/2026CQU-os-course-design/lab8/src/bsp/mmu.c:323:5: error: implicit declaration of function ‘os_asm_invalidate_tlb_all’ [-Wimplicit-function-declaration]
+  323 |     os_asm_invalidate_tlb_all();
+      |     ^~~~~~~~~~~~~~~~~~~~~~~~~
+gmake[2]: *** [bsp/CMakeFiles/bsp.dir/build.make:188：bsp/CMakeFiles/bsp.dir/mmu.c.obj] 错误 1
+gmake[1]: *** [CMakeFiles/Makefile2:304：bsp/CMakeFiles/bsp.dir/all] 错误 2
+gmake: *** [Makefile:91：all] 错误 2

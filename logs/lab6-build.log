@@ -1,0 +1,26 @@
+[  5%] Building C object kernel/hwi/CMakeFiles/hwi.dir/prt_gic_init.c.obj
+[ 11%] Building C object kernel/hwi/CMakeFiles/hwi.dir/prt_gicd_init.c.obj
+[ 16%] Building C object kernel/hwi/CMakeFiles/hwi.dir/prt_gicr_init.c.obj
+[ 16%] Built target hwi
+[ 22%] Building ASM object bsp/CMakeFiles/bsp.dir/start.S.obj
+[ 27%] Building ASM object bsp/CMakeFiles/bsp.dir/prt_reset_vector.S.obj
+[ 33%] Building C object bsp/CMakeFiles/bsp.dir/print.c.obj
+[ 38%] Building C object bsp/CMakeFiles/bsp.dir/vsnprintf_s.c.obj
+[ 44%] Building ASM object bsp/CMakeFiles/bsp.dir/prt_vector.S.obj
+[ 50%] Building C object bsp/CMakeFiles/bsp.dir/prt_exc.c.obj
+[ 55%] Building C object bsp/CMakeFiles/bsp.dir/hwi_init.c.obj
+[ 61%] Building C object bsp/CMakeFiles/bsp.dir/timer.c.obj
+[ 61%] Built target bsp
+[ 66%] Building C object kernel/tick/CMakeFiles/tick.dir/prt_tick.c.obj
+[ 66%] Built target tick
+[ 72%] Building C object kernel/task/CMakeFiles/task.dir/prt_task.c.obj
+[ 77%] Building C object kernel/task/CMakeFiles/task.dir/prt_task_init.c.obj
+[ 77%] Built target task
+[ 83%] Building C object kernel/sched/CMakeFiles/sched.dir/prt_sched_single.c.obj
+[ 83%] Built target sched
+[ 88%] Building C object kernel/sys/CMakeFiles/sys.dir/prt_sys.c.obj
+[ 88%] Built target sys
+[ 94%] Building C object CMakeFiles/miniEuler.elf.dir/main.c.obj
+[100%] Linking C executable miniEuler.elf
+/usr/bin/aarch64-linux-gnu-ld.bfd: warning: miniEuler.elf has a LOAD segment with RWX permissions
+[100%] Built target miniEuler.elf

@@ -1,0 +1,9 @@
+# 构建产物（可由 src 重新生成）
+**/build/
+*.o
+*.obj
+*.d
+__pycache__/
+*.pyc
+# 本地备份
+*.orig

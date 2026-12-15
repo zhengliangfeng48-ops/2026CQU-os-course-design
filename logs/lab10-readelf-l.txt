@@ -1,0 +1,17 @@
+
+Elf 文件类型为 EXEC (可执行文件)
+Entry point 0x29000000
+There are 2 program headers, starting at offset 64
+
+程序头：
+  Type           Offset             VirtAddr           PhysAddr
+                 FileSiz            MemSiz              Flags  Align
+  LOAD           0x0000000000010000 0x0000000029000000 0x0000000029000000
+                 0x0000000000028334 0x000000000003ca00  RWE    0x10000
+  GNU_STACK      0x0000000000000000 0x0000000000000000 0x0000000000000000
+                 0x0000000000000000 0x0000000000000000  RW     0x10
+
+ Section to Segment mapping:
+  段节...
+   00     .start_bspinit .start_text .text .rodata .eh_frame .heap .stack .percpu.data .data .os.bss .os.data .bss 
+   01     

@@ -1,0 +1,11 @@
+[ 12%] Building ASM object bsp/CMakeFiles/bsp.dir/start.S.obj
+[ 25%] Building ASM object bsp/CMakeFiles/bsp.dir/prt_reset_vector.S.obj
+[ 37%] Building C object bsp/CMakeFiles/bsp.dir/print.c.obj
+[ 50%] Building C object bsp/CMakeFiles/bsp.dir/vsnprintf_s.c.obj
+[ 62%] Building ASM object bsp/CMakeFiles/bsp.dir/prt_vector.S.obj
+[ 75%] Building C object bsp/CMakeFiles/bsp.dir/prt_exc.c.obj
+[ 75%] Built target bsp
+[ 87%] Building C object CMakeFiles/miniEuler.elf.dir/main.c.obj
+[100%] Linking C executable miniEuler.elf
+/usr/bin/aarch64-linux-gnu-ld.bfd: warning: miniEuler.elf has a LOAD segment with RWX permissions
+[100%] Built target miniEuler.elf
