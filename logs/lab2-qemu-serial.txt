@@ -7,4 +7,4 @@
                                                      |___/                               
 Test PRT_Printf int format 10 
 
-qemu-system-aarch64: terminating on signal 15 from pid 15771 (timeout)
+

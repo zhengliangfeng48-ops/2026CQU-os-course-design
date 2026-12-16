@@ -1,24 +1,9 @@
-   text	   data	    bss	    dec	    hex	filename
-    280	     48	 131072	 131400	  20148	/home/zlf/coding/2026CQU-os-course-design/lab1/build/miniEuler.elf
-== lab1 undefined symbols ==
-   text	   data	    bss	    dec	    hex	filename
-   3996	     24	 131076	 135096	  20fb8	/home/zlf/coding/2026CQU-os-course-design/lab2/build/miniEuler.elf
-== lab2 undefined symbols ==
-   text	   data	    bss	    dec	    hex	filename
-  11704	     24	 131072	 142800	  22dd0	/home/zlf/coding/2026CQU-os-course-design/lab4/build/miniEuler.elf
-== lab4 undefined symbols ==
-   text	   data	    bss	    dec	    hex	filename
-  13872	     68	 131080	 145020	  2367c	/home/zlf/coding/2026CQU-os-course-design/lab5/build/miniEuler.elf
-== lab5 undefined symbols ==
-   text	   data	    bss	    dec	    hex	filename
-  15612	    160	 213252	 229024	  37ea0	/home/zlf/coding/2026CQU-os-course-design/lab6/build/miniEuler.elf
-== lab6 undefined symbols ==
-   text	   data	    bss	    dec	    hex	filename
-  16220	    192	 213252	 229664	  38120	/home/zlf/coding/2026CQU-os-course-design/lab7/build/miniEuler.elf
-== lab7 undefined symbols ==
-   text	   data	    bss	    dec	    hex	filename
-  24796	    308	 213252	 238356	  3a314	/home/zlf/coding/2026CQU-os-course-design/lab8/build/miniEuler.elf
-== lab8 undefined symbols ==
-   text	   data	    bss	    dec	    hex	filename
-  25332	    308	 214532	 240172	  3aa2c	/home/zlf/coding/2026CQU-os-course-design/lab10/build/miniEuler.elf
-== lab10 undefined symbols ==
+各 lab 交叉编译产物段规模（text/data/bss，字节），来自云主机 aarch64-linux-gnu-gcc 11.4 构建：
+lab1 280 48 131072
+lab2 4040 24 131072
+lab4 11696 24 131072
+lab5 13912 68 131080
+lab6 19676 160 213276
+lab7 16180 192 213276
+lab8 24748 308 213276
+lab10 25300 308 214556

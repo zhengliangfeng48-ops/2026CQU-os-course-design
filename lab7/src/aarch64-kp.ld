@@ -6,8 +6,8 @@ _heap_size = 0x10000;
 
 MEMORY
 {
-    IMU_SRAM (rwx) : ORIGIN = 0x29000000, LENGTH = 0x800000 /* 内存区域 */
-    MMU_MEM (rwx) : ORIGIN = 0x29800000, LENGTH = 0x800000 /* 内存区域 */
+    IMU_SRAM (rwx) : ORIGIN = 0x40000000, LENGTH = 0x800000 /* 内存区域 */
+    MMU_MEM (rwx) : ORIGIN = 0x40800000, LENGTH = 0x800000 /* 内存区域 */
 }
 
 SECTIONS

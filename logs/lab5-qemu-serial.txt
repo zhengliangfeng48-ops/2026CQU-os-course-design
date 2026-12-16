@@ -6,32 +6,32 @@
                                                      |___/                               
 get tickcount.
 
-[0] current tick: 5
+[0] current tick: 2
 get tickcount.
 
-[1] current tick: 9
+[1] current tick: 4
 get tickcount.
 
-[2] current tick: 13
+[2] current tick: 6
 get tickcount.
 
-[3] current tick: 18
+[3] current tick: 8
 get tickcount.
 
-[4] current tick: 23
+[4] current tick: 9
 get tickcount.
 
-[5] current tick: 28
+[5] current tick: 14
 get tickcount.
 
-[6] current tick: 33
+[6] current tick: 16
 get tickcount.
 
-[7] current tick: 38
+[7] current tick: 17
 get tickcount.
 
-[8] current tick: 43
+[8] current tick: 19
 get tickcount.
 
-[9] current tick: 51
-qemu-system-aarch64: terminating on signal 15 from pid 16150 (timeout)
+[9] current tick: 21
+

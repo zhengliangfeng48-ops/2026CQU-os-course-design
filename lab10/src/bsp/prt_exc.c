@@ -56,7 +56,7 @@ OS_SEC_ALW_INLINE INLINE void OsHwiHandleActive(U32 irqNum)
             OsTickDispatcher();
             // PRT_Printf("_");
             break;
-        case 0xcb:
+        case 33:
             OsUartRxHandle();
             // PRT_Printf(".");
             break;

@@ -5,6 +5,6 @@
  |_| |_| |_|_|_| |_|_|_____\__,_|_|\___|_|    |_.__/ \__, | |_| |_|_| \_|\___/ \___|_|   
                                                      |___/                               
 Catch a SVC call.
-syscall number: 1, param 0: 0x40004a57
+syscall number: 1, param 0: 0x400049ea
 Hello, my first system call!
-qemu-system-aarch64: terminating on signal 15 from pid 15915 (timeout)
+

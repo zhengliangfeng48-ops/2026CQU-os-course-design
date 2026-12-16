@@ -1,1 +1,21 @@
-qemu-system-aarch64: terminating on signal 15 from pid 17248 (timeout)
+=== BANNER ===
+            _       _ _____      _             _             _   _ _   _ _   _           
+  _ __ ___ (_)_ __ (_) ____|   _| | ___ _ __  | |__  _   _  | | | | \ | | | | | ___ _ __ 
+ | '_ ` _ \| | '_ \| |  _|| | | | |/ _ \ '__| | '_ \| | | | | |_| |  \| | | | |/ _ \ '__|
+ | | | | | | | | | | | |__| |_| | |  __/ |    | |_) | |_| | |  _  | |\  | |_| |  __/ |   
+ |_| |_| |_|_|_| |_|_|_____\__,_|_|\___|_|    |_.__/ \__, | |_| |_|_| \_|\___/ \___|_|   
+                                                     |___/                               
+
+miniEuler # IDLE
+
+=== SEND b'top\r' ===
+top
+PID		Priority	Stack Size
+1		63		4096
+0		9		4096
+Total 2 tasks
+miniEuler # 
+=== SEND b'tick\r' ===
+tick
+Current Tick: 1238
+miniEuler # 

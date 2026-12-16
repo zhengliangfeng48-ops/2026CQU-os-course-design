@@ -2,7 +2,7 @@
 #include "prt_typedef.h"
 
 
-#define UART_0_REG_BASE 0xC4010000 // pl011 设备寄存器地址
+#define UART_0_REG_BASE 0x09000000 // pl011 设备寄存器地址
 // 寄存器及其位定义参见：https://developer.arm.com/documentation/ddi0183/g/programmers-model/summary-of-registers
 #define DW_UART_THR 0x00 // UARTDR(Data Register) 寄存器
 #define DW_UART_FR 0x18  // UARTFR(Flag Register) 寄存器
@@ -25,7 +25,7 @@ U32 PRT_UartInit(void)
 void uart_poll_send(unsigned char ch)
 {
     volatile int time = 100000;
-    *(unsigned long long int *)(0xC4010000) = ch;
+    *(unsigned long long int *)(0x09000000) = ch;
     while(time--);
 }
 

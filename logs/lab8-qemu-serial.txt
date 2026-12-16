@@ -1,1 +1,23 @@
-qemu-system-aarch64: terminating on signal 15 from pid 16959 (timeout)
+            _       _ _____      _             _             _   _ _   _ _   _           
+  _ __ ___ (_)_ __ (_) ____|   _| | ___ _ __  | |__  _   _  | | | | \ | | | | | ___ _ __ 
+ | '_ ` _ \| | '_ \| |  _|| | | | |/ _ \ '__| | '_ \| | | | | |_| |  \| | | | |/ _ \ '__|
+ | | | | | | | | | | | |__| |_| | |  __/ |    | |_) | |_| | |  _  | |\  | |_| |  __/ |   
+ |_| |_| |_|_|_| |_|_|_____\__,_|_|\___|_|    |_.__/ \__, | |_| |_|_| \_|\___/ \___|_|   
+                                                     |___/                               
+Test1Task
+task2runrun
+task1run ...
+task 2 run ...
+task 2 run ...
+task 2 run ...
+task 2 run ...
+task 2 run ...
+exit
+task 1 run ...
+task 1 run ...
+task 1 run ...
+task 1 run ...
+task 1 run ...
+exit
+IDLE
+qemu-system-aarch64: terminating on signal 15 from pid 4224 (timeout)

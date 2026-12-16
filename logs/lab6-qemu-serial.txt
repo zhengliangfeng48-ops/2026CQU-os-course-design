@@ -30,4 +30,4 @@
 task 2 run ...
 exit
 IDLE
-qemu-system-aarch64: terminating on signal 15 from pid 16391 (timeout)
+

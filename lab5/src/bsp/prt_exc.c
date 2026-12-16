@@ -56,7 +56,7 @@ OS_SEC_ALW_INLINE INLINE void OsHwiHandleActive(U32 irqNum)
     switch(irqNum){
         case 30:
             OsTickDispatcher();
-            // *(unsigned long long int *)(0xC4010000) = 'F';
+            // *(unsigned long long int *)(0x09000000) = 'F';
             // PRT_Printf(".");
             break;
         default:
@@ -73,7 +73,7 @@ OS_SEC_ALW_INLINE INLINE void OsHwiHandleActive(U32 irqNum)
 OS_SEC_L0_TEXT void OsHwiDispatch( U32 excType, struct ExcRegInfo *excRegs) //src/arch/cpu/armv8/common/hwi/prt_hwi.c
 {
     // 中断确认，相当于OsHwiNumGet()
-    // *(unsigned long long int *)(0xC4010000) = 'H';
+    // *(unsigned long long int *)(0x09000000) = 'H';
     U32 value = OsHwiNumGet();
     // U32 irq_num = value & 0x1ff;
     // U32 core_num = value & 0xe00;

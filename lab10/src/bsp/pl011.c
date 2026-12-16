@@ -31,8 +31,8 @@ static inline void UartSetBaudrate()
 
 void PRT_UartInit(void)
 {
-    WRITE_UINT32(0, GPIO_UTXD2_ADDR);
-    WRITE_UINT32(0, GPIO_URXD2_ADDR);
+    /* virt 平台 PL011 独占，无引脚复用，省略板级 GPIO 复用写 */
+
     /* First, disable everything */
     UART_REG(UART_CR) = 0;
 
